@@ -15,7 +15,9 @@ namespace WebApplication17.Controllers
 
         public IActionResult Index()
         {
-            var dd = "this is repo1";
+            var dd = "this is repo1_repo11";
+            dd = "this is repo11";
+            dd = "this is repo11";
             return View();
         }
 
